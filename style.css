@@ -1,0 +1,140 @@
+/* ===== 全局样式重置 ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== 页面整体样式 ===== */
+body {
+    font-family: "Microsoft YaHei", Arial, sans-serif; /* 字体 */
+    background-color: #f5f5f5; /* 背景色 */
+    color: #333; /* 文字颜色 */
+    line-height: 1.6; /* 行高，提升阅读体验 */
+}
+
+/* ===== 头部导航样式 ===== */
+header {
+    background-color: #2c3e50; /* 导航栏背景色 */
+    color: white; /* 导航文字颜色 */
+    padding: 1.5rem; /* 内间距 */
+    text-align: center; /* 文字居中 */
+}
+
+nav a {
+    color: white; /* 链接颜色 */
+    text-decoration: none; /* 去掉链接下划线 */
+    margin: 0 1rem; /* 链接之间间距 */
+    font-size: 1.1rem; /* 字体大小 */
+}
+
+nav a:hover {
+    color: #3498db; /* 鼠标悬浮时链接颜色变化 */
+}
+
+/* ===== 主体内容样式 ===== */
+main {
+    max-width: 1200px; /* 内容最大宽度，避免屏幕过宽时文字过长 */
+    margin: 2rem auto; /* 上下间距2rem，左右自动居中 */
+    padding: 0 1rem; /* 左右内间距，适配小屏幕 */
+    background-color: white; /* 主体背景色白色 */
+    border-radius: 8px; /* 圆角 */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* 轻微阴影，提升层次感 */
+    padding: 2rem; /* 内间距 */
+}
+
+/* ===== 专题卡片样式 ===== */
+.topic-card {
+    background-color: #f8f9fa;
+    border-left: 4px solid #3498db;
+    padding: 1.5rem;
+    margin: 2rem 0;
+    border-radius: 4px;
+}
+
+.topic-card h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+/* ===== 图片样式（国旗 + 风景图） ===== */
+main img {
+    max-width: 100%; /* 图片最大宽度不超过容器，适配响应式 */
+    height: auto; /* 高度自动，保持图片比例 */
+    border-radius: 4px; /* 图片圆角 */
+    margin: 1rem 0; /* 上下间距 */
+    border: 1px solid #eee; /* 轻微边框，增加层次感 */
+}
+
+/* ===== 风景图横向排列样式 ===== */
+.scenery-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem; /* 图片之间的间距 */
+    margin: 1.5rem 0;
+}
+
+.scenery-group img {
+    flex: 1 1 300px; /* 自动缩放，最小宽度300px */
+    height: 200px;
+    object-fit: cover; /* 保持图片比例，裁剪多余部分 */
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+/* ===== 列表样式 ===== */
+main ul {
+    margin-left: 2rem; /* 列表缩进 */
+    margin-bottom: 1rem; /* 底部间距 */
+}
+
+main li {
+    margin: 0.5rem 0; /* 列表项上下间距 */
+}
+
+/* ===== 详情页特色模块样式（feature-module） ===== */
+.feature-module {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+}
+
+.feature-module h3 {
+    color: #2c3e50;
+    margin-bottom: 0.8rem;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 0.5rem;
+}
+
+/* ===== 页脚样式 ===== */
+footer {
+    background-color: #2c3e50; /* 页脚背景色 */
+    color: white; /* 页脚文字颜色 */
+    text-align: center; /* 文字居中 */
+    padding: 1rem; /* 内间距 */
+    margin-top: 2rem; /* 顶部间距 */
+}
+
+/* ===== 响应式适配（手机端优化） ===== */
+@media (max-width: 768px) {
+    header {
+        padding: 1rem;
+    }
+    nav a {
+        display: block; /* 手机端链接纵向排列 */
+        margin: 0.5rem 0;
+    }
+    main {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+    .topic-card {
+        padding: 1rem;
+    }
+    .scenery-group img {
+        flex: 1 1 100%; /* 手机端图片竖向排列 */
+        height: auto;
+    }
+}

@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联合国五常国家列表</title>
+    <style>
+        /* 基础样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            list-style: none;
+            text-decoration: none;
+        }
+
+        /* 容器样式 */
+        .country-container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        /* 标题样式 */
+        .country-title {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 20px;
+            border-left: 4px solid #2c3e50;
+            padding-left: 15px;
+        }
+
+        /* 列表网格布局 */
+        .country-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        /* 列表项样式 */
+        .country-item {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            border: 1px solid #eee;
+        }
+
+        /*  hover 交互效果 */
+        .country-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border-color: #2c3e50;
+        }
+
+        /* 国家名称样式 */
+        .country-name {
+            font-size: 16px;
+            color: #2c3e50;
+            text-align: center;
+            display: block;
+        }
+
+        /* 响应式适配小屏幕 */
+        @media (max-width: 768px) {
+            .country-list {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+
+            .country-title {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="country-container">
+        <h2 class="country-title">联合国五常国家风土人情列表</h2>
+        <ul class="country-list">
+            <!-- 联合国五常国家列表项，href 替换为实际详情页地址 -->
+            <li class="country-item">
+                <a href="countries/china.html" class="country-name">中国</a>
+            </li>
+            <li class="country-item">
+                <a href="countries/usa.html" class="country-name">美国</a>
+            </li>
+            <li class="country-item">
+                <a href="countries/russia.html" class="country-name">俄罗斯</a>
+            </li>
+            <li class="country-item">
+                <a href="countries/uk.html" class="country-name">英国</a>
+            </li>
+            <li class="country-item">
+                <a href="countries/france.html" class="country-name">法国</a>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
